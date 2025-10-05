@@ -1,0 +1,4 @@
+use_case,business_unit,manual_hours_per_month,volume,error_rate,risk,confidence,dev_weeks,annual_savings_usd
+Invoice OCR,Finance,120,800,0.08,Medium,0.7,6,45000
+Email Triage NLP,Support,90,1500,0.12,Low,0.6,4,30000
+Pick List Optimization,Ops,200,300,0.05,High,0.5,10,60000
