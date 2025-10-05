@@ -1,0 +1,6 @@
+id,topic,difficulty,est_minutes
+m1,sql,beginner,30
+m2,python,beginner,40
+m3,python,intermediate,60
+m4,ai,beginner,30
+m5,ai,intermediate,50

@@ -1,0 +1,5 @@
+id,channel,text,severity,account_value,monthly_users
+1,Intercom,App crashes on login,high,20000,500
+2,Email,Reporting exports wrong date format,medium,12000,800
+3,CSM,Need SSO for enterprise,high,50000,1200
+4,Review,Confusing onboarding flow,medium,8000,2000

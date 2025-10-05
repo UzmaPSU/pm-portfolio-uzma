@@ -1,0 +1,26 @@
+{
+  "households": [
+    {
+      "name": "Unit 2B",
+      "members": [
+        "Uzma",
+        "A",
+        "B"
+      ],
+      "tasks": [
+        {
+          "name": "Dishes",
+          "freq": "daily"
+        },
+        {
+          "name": "Trash",
+          "freq": "weekly"
+        },
+        {
+          "name": "Vaccum",
+          "freq": "weekly"
+        }
+      ]
+    }
+  ]
+}
